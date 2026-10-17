@@ -17,7 +17,6 @@ flowchart TD
     %% 🏛️ COLUMN: Anne/UK
     %% ==================================
     subgraph Col_Anne [Anne] 
-    
         13-Jun-25[13-Jun-25<br>Anne first emails Larry]:::Anne
         16-Jul-25[16-Jul-25<br>Meeting at St George's]:::Anne
         
@@ -29,8 +28,6 @@ flowchart TD
     %% 🏛️ COLUMN: UK
     %% ==================================
     subgraph Col_UK [UK] 
-    
-
         18-Aug-25[18-Aug-25<br>Caroline's first email]:::UK
         15-Sep-25[15-Sep-25<br>Caroline's 2nd email]:::UK
         
