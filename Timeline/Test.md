@@ -31,8 +31,8 @@ classDef invisible stroke:#FFFFFF,fill:#FFFFFF,color:#FFFFFF
         A3 ~~~ B3 ~~~ C3 ~~~ D3 ~~~ E3
     end
 
-    C3 -- triggered questions? ---> D2
-    E3 -- was appropriate follow up made? --->
+    C3 -- triggered questions ---> D2
+    E3 -- was communication appropriate --->
 
 
 
