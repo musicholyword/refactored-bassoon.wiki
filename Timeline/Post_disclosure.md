@@ -26,7 +26,7 @@ flowchart TD
     %% ==================================
     %% 🏛️ COLUMN: Anne/UK
     %% ==================================
-    subgraph Col_Anne 
+    subgraph Col_Anne [Anne]
         13-Jun-25["13-Jun-25<br>Anne first emails Larry"]:::Anne
         16-Jul-25["16-Jul-25<br>Meeting at St George's"]:::Anne
         18-Aug-25["18-Aug-25<br>Caroline's first email"]:::UK
@@ -39,10 +39,10 @@ flowchart TD
     %% ==========================================
     %% 🏛️ COLUMN 2: WELS
     %% ==========================================
-    subgraph Col_WELS 
-        when_1[Kickoff & Setup]:::WELS
-        when_2[Core Architecture]:::WELS
-        25-Sep-25["September CICR meeting"]:::WELS
+    subgraph Col_WELS [WELS]
+        when_1[Any discussion following initial disclosure]:::WELS
+        when_2[Meeting, legal advice?]:::WELS
+        25-Sep-25[September CICR meeting]:::WELS
 
         when_1 --> when_2 --> 25-Sep-25
     end
@@ -51,9 +51,9 @@ flowchart TD
     %% 🔗 INTER-COLUMN CONNECTIONS & LABELS
     %% ==========================================
     %% Connect dates to their tasks with descriptive text labels
-    16-Jul-25 -- "What is the initial response?" --> when_1
-    16-Jul-25 -- "Milestone Deadline" --> Task2
-    Task2 -.-> Note1
+    16-Jul-25 --- when_1
+    18-Aug-25 --- when_2
+    when_2 -- Prompts further questions ---> 15-Sep-25
 
     %% ==========================================
     %% 🔏 FORCE COLUMNS TO STAY SIDE-BY-SIDE
