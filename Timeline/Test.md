@@ -1,6 +1,6 @@
   
 ```mermaid  
-flowchart TD;
+flowchart LR;
 
     subgraph col1 [Column 1]
         direction TB;
@@ -29,10 +29,10 @@ flowchart TD;
         A3 --- B3 --- C3 --- D3
     end
 
-    C1 ~~~ A2
-    D1 ~~~ B2 ~~~ A3
-    C2 ~~~ B3
-    D2 ~~~ C3
+    C1 --- A2
+    D1 --- B2 --- A3
+    C2 --- B3
+    D2 --- C3
     
 
 
