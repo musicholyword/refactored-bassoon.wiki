@@ -1,6 +1,6 @@
   
 ```mermaid  
-flowchart LR;
+flowchart TD;
 
     subgraph col1 [Column 1]
         direction TB;
