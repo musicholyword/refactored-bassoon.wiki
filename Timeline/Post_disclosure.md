@@ -7,11 +7,11 @@ flowchart TD
     %% ==================================
     %% 🎨 STYLE DEFINITIONS (Excalidraw-like)
     %% ==================================
-    classDef WELS stroke:#2D4058,fill:#DBE3EC,stroke-width:2px,color:#2D4058,text-underline-offset:0rem,text-decoration-thickness:2px
+    classDef WELS stroke:#2D4058,fill:#DBE3EC,stroke-width:2px,color:#2D4058,text-underline-offset:0.1rem,text-decoration-thickness:2px
     classDef WELS_question stroke:#2D4058,fill:#DBE3EC,stroke-width:2px,color:#2D4058,font-style:italic
-    classDef Anne stroke:#3E6867,fill:#E6F0F0,stroke-width:2px,color:#3E6867,text-underline-offset:0rem,text-decoration-thickness:2px
+    classDef Anne stroke:#3E6867,fill:#E6F0F0,stroke-width:2px,color:#3E6867,text-underline-offset:0.1rem,text-decoration-thickness:2px
     classDef Anne_question stroke:#3E6867,fill:#E6F0F0,stroke-width:2px,color:#3E6867,font-style:italic
-    classDef UK stroke:#614058,fill:#EFE6EC,stroke-width:2px,color:#614058,text-underline-offset:0rem,text-decoration-thickness:2px
+    classDef UK stroke:#614058,fill:#EFE6EC,stroke-width:2px,color:#614058,text-underline-offset:0.1rem,text-decoration-thickness:2px
 
     %% ==================================
     %% 🏛️ COLUMN: Anne/UK
