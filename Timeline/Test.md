@@ -18,7 +18,7 @@ classDef invisible stroke:#FFFFFF,fill:#FFFFFF,color:#FFFFFF
         B2[16-Jul-25]
         C2[18-Aug-25]
         D2[15-Sep-25]
-        E3:::invisible
+        E2:::invisible
         A2 ~~~ B2 ~~~ C2 ~~~ D2 ~~~ E2
     end
 
@@ -32,7 +32,7 @@ classDef invisible stroke:#FFFFFF,fill:#FFFFFF,color:#FFFFFF
     end
 
     C3 -- triggered questions ---> D2
-    E3 -- was communication appropriate --->
+    E3 -- was communication appropriate ---> E2
 
 
 
