@@ -18,8 +18,8 @@ flowchart TD
     %% ==================================
     subgraph Col_Anne [Anne] 
     
-        13-Jun-25["<u style='text-decoration:none;'>13-Jun-25<br>Anne first emails Larry</u>"]:::Anne
-        16-Jul-25["<u style='text-decoration:none;'>16-Jul-25<br>Meeting at St George's</u>"]:::Anne
+        13-Jun-25[<u style='text-decoration:none;'>13-Jun-25<br>Anne first emails Larry</u>]:::Anne
+        16-Jul-25[<u style='text-decoration:none;'>16-Jul-25<br>Meeting at St George's</u>]:::Anne
         
         %% Vertical Flow
         13-Jun-25 --> 16-Jul-25
@@ -31,8 +31,8 @@ flowchart TD
     subgraph Col_UK [UK] 
     
 
-        18-Aug-25["<u style='text-decoration:none;'>18-Aug-25<br>Caroline's first email</u>"]:::UK
-        15-Sep-25["<u style='text-decoration:none;'>15-Sep-25<br>Caroline's 2nd email</u>"]:::UK
+        18-Aug-25[<u style='text-decoration:none;'>18-Aug-25<br>Caroline's first email</u>]:::UK
+        15-Sep-25[<u style='text-decoration:none;'>15-Sep-25<br>Caroline's 2nd email</u>]:::UK
         
         %% Vertical Flow
         18-Aug-25 --> 15-Sep-25
