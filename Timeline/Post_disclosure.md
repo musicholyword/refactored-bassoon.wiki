@@ -75,10 +75,10 @@ flowchart TD
     click 26-Oct-25 href "https://github.com/musicholyword/refactored-bassoon/wiki/26-Oct-25"
     click 27-Oct-25 href "https://github.com/musicholyword/refactored-bassoon/wiki/27-Oct-25"
 
-    style Col_Anne fill:#fff,stroke:#fff,color:#eee,filter:none
-    style Col_WELS fill:#fff,stroke:#eee,filter:none
-    style Col_UK fill:#fff,stroke:#eee,filter:none
+    style Col_Anne fill:#fff,stroke:#fff,color:#fff,filter:none
+    style Col_WELS fill:#fff,stroke:#fff,color:#fff,filter:none
+    style Col_UK fill:#fff,stroke:#fff,color:#fff,filter:none
     
     linkStyle 5 color:#2D4058,font-style:italic
-    linkStyle 4 color:#2D4058,font-style:italic
+    linkStyle 4 color:#2D4058,font-style:italic,fill:none
 ```
