@@ -1,23 +1,30 @@
   
 ```mermaid  
 swimlane-beta TD;
-
-classDef invisible stroke:#FFFFFF,fill:#FFFFFF,color:#FFFFFF
+    %% ==================================
+    %% 🎨 STYLE DEFINITIONS (Excalidraw-like)
+    %% ==================================
+    classDef WELS stroke:#2D4058,fill:#DBE3EC,stroke-width:2px,color:#2D4058,text-underline-offset:1px,text-decoration-thickness:2px
+    classDef WELS_question stroke:#2D4058,fill:#DBE3EC,stroke-width:2px,color:#2D4058,font-style:italic
+    classDef Anne stroke:#3E6867,fill:#E6F0F0,stroke-width:2px,color:#3E6867,text-underline-offset:1px,text-decoration-thickness:2px
+    classDef Anne_question stroke:#3E6867,fill:#E6F0F0,stroke-width:2px,color:#3E6867,font-style:italic
+    classDef UK stroke:#614058,fill:#EFE6EC,stroke-width:2px,color:#614058,text-underline-offset:1px,text-decoration-thickness:2px
+    classDef invisible stroke:#FFFFFF,fill:#FFFFFF,color:#FFFFFF,filter:none
 
     subgraph col1 [Column 1]
         A1:::invisible
-        B1[unknown-date-1]
-        C1
-        D1
-        E1
+        B1[unknown-date-1]:::WELS
+        C1:::invisible
+        D1:::invisible
+        E1:::invisible
         A1 ~~~ B1 ~~~ C1 ~~~ D1 ~~~ E1
     end
 
     subgraph col2 [Column 2]
-        A2[13-Jun-25]
-        B2[16-Jul-25]
-        C2[18-Aug-25]
-        D2[15-Sep-25]
+        A2[13-Jun-25]:::Anne
+        B2[16-Jul-25]:::Anne
+        C2[19-Aug-25]:::UK
+        D2[15-Sep-25]:::UK
         E2:::invisible
         A2 ~~~ B2 ~~~ C2 ~~~ D2 ~~~ E2
     end
@@ -25,16 +32,32 @@ classDef invisible stroke:#FFFFFF,fill:#FFFFFF,color:#FFFFFF
     subgraph col3 [Column 3]
         A3:::invisible
         B3:::invisible
-        C3[unknown-date-2]
-        D3[What is understood by WELS at this point? Caroline was asked for additional details, but no clarification of meaning. Why so focused on criminality? That's a weird boundary line for PASTORS!]
-        E3[25-Sep-25]
+        C3[unknown-date-2]:::WELS
+        D3[What is understood by WELS at this point?]:::WELS_question
+        E3[25-Sep-25]:::WELS
         A3 ~~~ B3 ~~~ C3 ~~~ D3 ~~~ E3
     end
 
     C3 -- triggered questions ---> D2
     E3 -- was communication appropriate ---> E2
 
+    %% ==========================================
+    %% 🖱️ CLICKABLE LINK DEFINITIONS
+    %% ==========================================
+    click A2 href "https://github.com/musicholyword/refactored-bassoon/wiki/13-Jun-25"
+    click B2 href "https://github.com/musicholyword/refactored-bassoon/wiki/16-Jul-25"
+    click unknown-date-1 href "https://github.com/musicholyword/refactored-bassoon/wiki/unknown-date-1"
+    click C2 href "https://github.com/musicholyword/refactored-bassoon/wiki/19-Aug-25"
+    click unknown-date-2 href "https://github.com/musicholyword/refactored-bassoon/wiki/unknown-date-2"
+    click D2 href "https://github.com/musicholyword/refactored-bassoon/wiki/15-Sep-25"
+    click E3 href "https://github.com/musicholyword/refactored-bassoon/wiki/25-Sep-25"
+    click 26-Oct-25 href "https://github.com/musicholyword/refactored-bassoon/wiki/26-Oct-25"
+    click 27-Oct-25 href "https://github.com/musicholyword/refactored-bassoon/wiki/27-Oct-25"
 
-
-
+    style col1 fill:#ffffee,stroke:#fff,color:#fff,filter:none
+    style col2 fill:#ffeeff,stroke:#fff,color:#fff,filter:none
+    style col3 fill:#eeffff,stroke:#fff,color:#fff,filter:none
+    
+    linkStyle 5 color:#2D4058,font-style:italic
+    linkStyle 4 color:#2D4058,font-style:italic,fill:none
 ```    
