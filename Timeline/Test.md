@@ -8,7 +8,7 @@ swimlane-beta TD;
         B1
         C1
         D1
-        A1 --- B1 --- C1 --- D1
+        A1 ~~~ B1 ~~~ C1 ~~~ D1
     end
 
     subgraph col2 [Column 2]
