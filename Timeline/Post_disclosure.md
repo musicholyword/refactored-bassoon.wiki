@@ -51,8 +51,8 @@ flowchart TD
     %% 🔗 INTER-COLUMN CONNECTIONS & LABELS
     %% ==========================================
     %% Connect dates to their tasks with descriptive text labels
-    16-Jul-25 --- when_1
-    18-Aug-25 --- when_2
+   
+
     when_2 -- Prompts further questions ---> 15-Sep-25
 
     %% ==========================================
@@ -60,7 +60,7 @@ flowchart TD
     %% ==========================================
     %% This invisible connection forces Column 2 to align next to Column 1 
     %% instead of stacking vertically underneath it.
-    18-Aug-25 ~~~ when_1
+    16-Jul-25 ~~~ 18-Aug-25 ~~~ when_1;
 
     %% ==========================================
     %% 🖱️ CLICKABLE LINK DEFINITIONS
@@ -80,4 +80,5 @@ flowchart TD
     style Col_UK fill:#fff,stroke:#eee,filter:none
     
     linkStyle 5 color:#2D4058,font-style:italic
+    linkStyle 4 color:#2D4058,font-style:italic
 ```
