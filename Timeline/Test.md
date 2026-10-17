@@ -13,7 +13,7 @@ swimlane-beta TD;
 
     subgraph col1 [Column 1]
         A1:::invisible
-        B1[unknown-date-1]:::WELS
+        B1(What occurred in response to this disclosure?):::WELS
         C1:::invisible
         D1:::invisible
         E1:::invisible
@@ -25,8 +25,8 @@ swimlane-beta TD;
         B2[16-Jul-25]:::Anne
         C2[19-Aug-25]:::UK
         D2[15-Sep-25]:::UK
-        E2:::invisible
-        A2 ~~~ B2 ~~~ C2 ~~~ D2 ~~~ E2
+        E2(Were the UK pastors and charity adequately informed of any decisions made?):::WELS_question
+        A2 --- B2 ~~~ C2 --- D2 ~~~ E2
     end
 
     subgraph col3 [Column 3]
@@ -46,9 +46,9 @@ swimlane-beta TD;
     %% ==========================================
     click A2 href "https://github.com/musicholyword/refactored-bassoon/wiki/13-Jun-25"
     click B2 href "https://github.com/musicholyword/refactored-bassoon/wiki/16-Jul-25"
-    click unknown-date-1 href "https://github.com/musicholyword/refactored-bassoon/wiki/unknown-date-1"
+    click B1 href "https://github.com/musicholyword/refactored-bassoon/wiki/unknown-date-1"
     click C2 href "https://github.com/musicholyword/refactored-bassoon/wiki/19-Aug-25"
-    click unknown-date-2 href "https://github.com/musicholyword/refactored-bassoon/wiki/unknown-date-2"
+    click C3 href "https://github.com/musicholyword/refactored-bassoon/wiki/unknown-date-2"
     click D2 href "https://github.com/musicholyword/refactored-bassoon/wiki/15-Sep-25"
     click E3 href "https://github.com/musicholyword/refactored-bassoon/wiki/25-Sep-25"
     click 26-Oct-25 href "https://github.com/musicholyword/refactored-bassoon/wiki/26-Oct-25"
