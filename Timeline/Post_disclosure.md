@@ -19,20 +19,20 @@ flowchart TD
     classDef regularBox fill:#f3f4f6,stroke:#9ca3af,stroke-width:2px,color:#000;
     classDef noteBox fill:#fef08a,stroke:#ca8a04,stroke-width:1px,color:#000,stroke-dasharray: 5 5;
 
-    classDef WELS stroke:#2D4058,fill:#DBE3EC
-    classDef Anne stroke:#3E6867,fill:#E6F0F0
+    classDef WELS stroke:#2D4058,fill:#DBE3EC,stroke-width:2px,color:#2D4058
+    classDef Anne stroke:#3E6867,fill:#E6F0F0,stroke-width:2px,color:#3E6867
+    classDef UK stroke:#614058,fill:#EFE6EC,stroke-width:2px,color:#614058
 
     %% ==================================
-    %% 🏛️ COLUMN 1: MILESTONES (Invisible links force layout)
+    %% 🏛️ COLUMN Anne
     %% ==================================
-    subgraph Column_1 [Project Timeline]
-        direction TB
-        13-Jun-25["📅 13-Jun-25"]:::clickableDate
-        16-Jul-25["📅 16-Jul-25"]:::clickableDate
-        18-Aug-25["📅 18-Aug-25"]:::clickableDate
+    subgraph Col_Anne [Anne]
+        13-Jun-25["📅 13-Jun-25"]:::Anne
+        16-Jul-25["📅 16-Jul-25"]:::Anne
+        18-Aug-25["📅 18-Aug-25"]:::UK
         
-        %% Strict vertical sequence for Column 1
-        Date1 --> Date2 --> Date3
+        %% Vertical Flow
+        13-Jun-25 --> 16-Jul-25 --> 18-Aug-25
     end
 
     %% ==========================================
@@ -49,8 +49,8 @@ flowchart TD
     %% 🔗 INTER-COLUMN CONNECTIONS & LABELS
     %% ==========================================
     %% Connect dates to their tasks with descriptive text labels
-    Date1 -- "Phase 1 Starts" --> Task1
-    Date2 -- "Milestone Deadline" --> Task2
+    13-Jun-25 -- "Phase 1 Starts" --> Task1
+    16-Jul-25 -- "Milestone Deadline" --> Task2
     Task2 -.-> Note1
 
     %% ==========================================
@@ -66,4 +66,9 @@ flowchart TD
     click 13-Jun-25 href "https://github.com/musicholyword/refactored-bassoon/wiki/13-Jun-25"
     click 16-Jul-25 href "https://github.com/musicholyword/refactored-bassoon/wiki/16-Jul-25"
     click 18-Aug-25 href "https://github.com/musicholyword/refactored-bassoon/wiki/18-Aug-25"
+    click 15-Sep-25 href "https://github.com/musicholyword/refactored-bassoon/wiki/15-Sep-25"
+    click 26-Oct-25 href "https://github.com/musicholyword/refactored-bassoon/wiki/26-Oct-25"
+    click 27-Oct-25 href "https://github.com/musicholyword/refactored-bassoon/wiki/27-Oct-25"
+
+    style Col_Anne fill:#fff,stroke:#ccc
 ```
