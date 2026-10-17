@@ -17,11 +17,7 @@ flowchart TD;
         25-Sep-25[September CICR]
     end
 
-    subgraph row1 [Row 1]
-        direction LR;
-        when_1
-        18-Aug-25
-    end
+    18-Aug-25 ~~~ 13-Jun-25
 
 
 
