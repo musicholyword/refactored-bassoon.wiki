@@ -20,9 +20,6 @@ flowchart TD
         directionTB;
         13-Jun-25["13-Jun-25<br>Anne first emails Larry"]:::Anne;
         16-Jul-25["16-Jul-25<br>Meeting at St George's"]:::Anne;
-        
-        %% Vertical Flow
-        13-Jun-25 --> 16-Jul-25
     end
 
     %% ==================================
@@ -47,7 +44,6 @@ flowchart TD
         question_1(What is understood by WELS at this point? Caroline was asked for additional details, but no clarification of meaning. Why so focused on criminality? That's a weird boundary line for PASTORS!):::WELS_question
         25-Sep-25[September CICR meeting]:::WELS
 
-        when_1 --> when_2 --> question_1 --> 25-Sep-25
     end
 
     %% ==========================================
@@ -65,10 +61,16 @@ flowchart TD
     %% instead of stacking vertically underneath it.
     %% 16-Jul-25 ~~~ 18-Aug-25 ~~~ when_1;
 
-    subgraph row [ROW];
+    subgraph row1 [ROW1]
         direction LR;
         when_2
         18-Aug-25
+    end
+
+    subgraph row2 [ROW2]
+        direction LR;
+        16-Jul-25
+        when_1
     end
 
 
