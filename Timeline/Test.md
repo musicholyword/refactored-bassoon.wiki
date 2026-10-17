@@ -4,31 +4,36 @@ flowchart LR;
 
     subgraph col1 [Column 1]
         direction TB;
-        13-Jun-25[Anne emails Larry]
-        16-Jul-25[Meeting in London]
-        when_1[Events post disclosure]
+        A1
+        B1
+        C1
+        D1
     end
 
     subgraph col2 [Column 2]
         direction TB;
-        18-Aug-25[Caroline's first email]
-        when_2[Events following email]
-        15-Sep-25[Caroline's second email]
-        25-Sep-25[September CICR]
+        A2
+        B2
+        C2
+        D2
     end
 
-    13-Jun-25 ~~~ 18-Aug-25
+    subgraph col3 [Column 3]
+        direction TB;
+        A3
+        B3
+        C3
+        D3
+    end
+
+    C1 ~~~ A2
+    D1 ~~~ B2 ~~~ A3
+    C2 ~~~ B3
+    D2 ~~~ C3
+    
 
 
 
-    click 13-Jun-25 href "https://github.com/musicholyword/refactored-bassoon/wiki/13-Jun-25"
-    click 16-Jul-25 href "https://github.com/musicholyword/refactored-bassoon/wiki/16-Jul-25"
-    click when_1 href "https://github.com/musicholyword/refactored-bassoon/wiki/unknown-date-1"
-    click 18-Aug-25 href "https://github.com/musicholyword/refactored-bassoon/wiki/18-Aug-25"
-    click when_2 href "https://github.com/musicholyword/refactored-bassoon/wiki/unknown-date-2"
-    click 15-Sep-25 href "https://github.com/musicholyword/refactored-bassoon/wiki/15-Sep-25"
-    click 25-Sep-25 href "https://github.com/musicholyword/refactored-bassoon/wiki/25-Sep-25"
-    click 26-Oct-25 href "https://github.com/musicholyword/refactored-bassoon/wiki/26-Oct-25"
-    click 27-Oct-25 href "https://github.com/musicholyword/refactored-bassoon/wiki/27-Oct-25"
+
 
 ```    
