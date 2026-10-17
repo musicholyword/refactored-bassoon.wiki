@@ -29,11 +29,6 @@ flowchart LR;
         A3 --- B3 --- C3 --- D3
     end
 
-    C1 --- A2
-    D1 --- B2 --- A3
-    C2 --- B3
-    D2 --- C3
-    
 
 
 
