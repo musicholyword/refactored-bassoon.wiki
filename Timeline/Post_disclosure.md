@@ -17,6 +17,7 @@ flowchart TD
     %% 🏛️ COLUMN: Anne/UK
     %% ==================================
     subgraph Col_Anne [Anne]; 
+        directionTB;
         13-Jun-25["13-Jun-25<br>Anne first emails Larry"]:::Anne;
         16-Jul-25["16-Jul-25<br>Meeting at St George's"]:::Anne;
         
@@ -28,6 +29,7 @@ flowchart TD
     %% 🏛️ COLUMN: UK
     %% ==================================
     subgraph Col_UK [UK]; 
+        directionTB;
         18-Aug-25["18-Aug-25<br>Caroline's first email"]:::UK;
         15-Sep-25["15-Sep-25<br>Caroline's 2nd email"]:::UK;
         
@@ -39,6 +41,7 @@ flowchart TD
     %% 🏛️ COLUMN 2: WELS
     %% ==========================================
     subgraph Col_WELS [WELS]
+        directionTB;
         when_1[Any discussion following initial disclosure]:::WELS
         when_2[Meeting, legal advice?]:::WELS
         question_1(What is understood by WELS at this point? Caroline was asked for additional details, but no clarification of meaning. Why so focused on criminality? That's a weird boundary line for PASTORS!):::WELS_question
@@ -60,7 +63,14 @@ flowchart TD
     %% ==========================================
     %% This invisible connection forces Column 2 to align next to Column 1 
     %% instead of stacking vertically underneath it.
-    16-Jul-25 ~~~ 18-Aug-25 ~~~ when_1;
+    %% 16-Jul-25 ~~~ 18-Aug-25 ~~~ when_1;
+
+    subgraph row [ROW];
+        direction LR;
+        when_2
+        18-Aug-25
+    end
+
 
     %% ==========================================
     %% 🖱️ CLICKABLE LINK DEFINITIONS
