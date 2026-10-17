@@ -18,8 +18,8 @@ flowchart TD
     %% ==================================
     subgraph Col_Anne [Anne] 
     
-        13-Jun-25[<span style='text-decoration:none;'>13-Jun-25<br>Anne first emails Larry</span>]:::Anne
-        16-Jul-25[<span style='text-decoration:none;'>16-Jul-25<br>Meeting at St George's</span>]:::Anne
+        13-Jun-25[13-Jun-25<br>Anne first emails Larry]:::Anne
+        16-Jul-25[16-Jul-25<br>Meeting at St George's]:::Anne
         
         %% Vertical Flow
         13-Jun-25 --> 16-Jul-25
@@ -31,8 +31,8 @@ flowchart TD
     subgraph Col_UK [UK] 
     
 
-        18-Aug-25[<span style='text-decoration:none;'>18-Aug-25<br>Caroline's first email</span>]:::UK
-        15-Sep-25[<span style='text-decoration:none;'>15-Sep-25<br>Caroline's 2nd email</span>]:::UK
+        18-Aug-25[18-Aug-25<br>Caroline's first email]:::UK
+        15-Sep-25[15-Sep-25<br>Caroline's 2nd email]:::UK
         
         %% Vertical Flow
         18-Aug-25 --> 15-Sep-25
@@ -42,12 +42,12 @@ flowchart TD
     %% 🏛️ COLUMN 2: WELS
     %% ==========================================
     subgraph Col_WELS [WELS]
-        when_1[<u style='text-decoration:none;'>Any discussion following initial disclosure</u>]:::WELS
-        when_2[<u style='text-decoration:none;'>Meeting, legal advice?</u>]:::WELS
+        when_1[Any discussion following initial disclosure]:::WELS
+        when_2[Meeting, legal advice?]:::WELS
         question_1(What is understood by WELS at this point? Caroline was asked for additional details, but no clarification of meaning. Why so focused on criminality? That's a weird boundary line for PASTORS!):::WELS_question
-        25-Sep-25[<u style='text-decoration:none;'>September CICR meeting</u>]:::WELS
+        25-Sep-25[September CICR meeting]:::WELS
 
-        when_1 --> when_2 ---> question_1 --> 25-Sep-25
+        when_1 --> when_2 --> question_1 --> 25-Sep-25
     end
 
     %% ==========================================
@@ -56,7 +56,7 @@ flowchart TD
     %% Connect dates to their tasks with descriptive text labels
     16-Jul-25 --- when_1
     18-Aug-25 --- when_2
-    when_2 -- <span style='fill:none;'Prompts further questions</span> ---> 15-Sep-25
+    when_2 -- Prompts further questions ---> 15-Sep-25
 
     %% ==========================================
     %% 🔏 FORCE COLUMNS TO STAY SIDE-BY-SIDE
@@ -81,4 +81,6 @@ flowchart TD
     style Col_Anne fill:#fff,stroke:#fff,color:#eee
     style Col_WELS fill:#fff,stroke:#eee
     style Col_UK fill:#fff,stroke:#eee
+    
+    linkStyle 5 color:#2D4058,font-style:italic
 ```
