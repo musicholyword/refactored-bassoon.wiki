@@ -1,6 +1,6 @@
   
 ```mermaid  
-flowchart TD;
+swimlane-beta TD;
 
     subgraph col1 [Column 1]
         direction TB;
