@@ -32,7 +32,7 @@ swimlane-beta TD;
     subgraph col3 [Column 3]
         A3:::invisible
         B3:::invisible
-        C3[unknown-date-2]:::WELS
+        C3(What occurs in response to this?):::WELS
         D3[What is understood by WELS at this point?]:::WELS_question
         E3[25-Sep-25]:::WELS
         A3 ~~~ B3 ~~~ C3 ~~~ D3 ~~~ E3
@@ -40,6 +40,9 @@ swimlane-beta TD;
 
     C3 -- triggered questions ---> D2
     E3 -- was communication appropriate ---> E2
+
+    B2 --- B1
+    C2 --- C3
 
     %% ==========================================
     %% 🖱️ CLICKABLE LINK DEFINITIONS
