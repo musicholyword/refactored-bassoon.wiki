@@ -1,10 +1,11 @@
 # Timeline post disclosure
 
 ```mermaid
-graphTD
+flowchart LR
     A[13-Jun-25] --> B[16-Jul-25]
     
-    click A "wiki/Events/13-Jun-25.md" "13-Jun-25"
-    click B "/wiki/Events/16-Jul-25" "Open internal wiki link"
+    click A href "https://github.com/musicholyword/refactored-bassoon/wiki/13-Jun-25"
+    click B href "https://github.com/musicholyword/refactored-bassoon/wiki/16-Jul-25"
+
 ```
 
